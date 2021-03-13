@@ -1,3 +1,5 @@
 Welcome to the CoLabo Tools wiki!
 
 The idea is to add pages about resources, tips & tricks, guides, etc.
+
+[Native R on M1/Apple Silicon ](r-apple-m1)
