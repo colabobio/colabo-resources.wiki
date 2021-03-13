@@ -1,6 +1,7 @@
 R can be run natively on the Apple M1 Macs. Some discussion below from the tidyverse and Rstudio repos is a useful reference:
 
 https://github.com/tidyverse/tidyverse/issues/248
+
 https://github.com/rstudio/rstudio/issues/8652
 
 But the important steps to get the unstable 4.1 release of R for ARM 64 installed on Mac are listed in the following post at R-bloggers:
