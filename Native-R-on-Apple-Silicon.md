@@ -1,4 +1,4 @@
-R can be run natively on the Apple M1 Macs. Some discussion below from the tidyverse and Rstudio repos is a useful reference:
+R can be run natively on the Apple M1 (arm64) Macs. Some discussion below from the tidyverse and Rstudio repos is a useful reference:
 
 https://github.com/tidyverse/tidyverse/issues/248
 
