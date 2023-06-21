@@ -1,4 +1,4 @@
-* Introductory courses to R
+* R introductory courses:
   - https://www.datacamp.com/courses/free-introduction-to-r
   - https://www.coursera.org/learn/r-programming
   - https://www.codecademy.com/learn/learn-r
