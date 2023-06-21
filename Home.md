@@ -7,3 +7,4 @@ The idea is to add pages about resources, tips & tricks, guides, etc.
 * [UMMS resources](UMMS-resources)
 * [Conda environments for R](Conda-environments-for-R)
 * [Using latest RStudio in Conda](Using-latest-RStudio-from-conda-environment)
+* [R & Logistic Regression resources](R-&-Logistic-Regression-resources)
