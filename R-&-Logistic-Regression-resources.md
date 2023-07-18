@@ -28,3 +28,10 @@
   - https://www.datacamp.com/tutorial/logistic-regression-R
   - https://www.machinelearningplus.com/machine-learning/logistic-regression-tutorial-examples-r/
   - https://uc-r.github.io/logistic_regression
+
+* Multiple Imputation methods, packages, etc:
+  - Main page of MICE - https://amices.org/mice/
+  - Flexible Imputation of Missing Data: https://stefvanbuuren.name/fimd/index.html
+  - MICE Explained - https://stats.stackexchange.com/questions/421545/multiple-imputation-by-chained-equations-mice-explained
+  - Amelia II: a Program for Missing Data - https://gking.harvard.edu/amelia
+
