@@ -6,6 +6,7 @@
   - https://www.udemy.com/course/r-basics/
 
 * Online books on R:
+  - https://rc2e.com/
   - https://alexd106.github.io/intro2R/index.html
   - https://r-unimelb.gitbook.io/rbook/
   - https://ready4r.netlify.app/labbook/
