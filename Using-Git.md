@@ -16,7 +16,7 @@ Some resources on using Git and GitHub:
 ## Some resources from GitHub
 
 * Introduction to GitHub course: https://lab.github.com/githubtraining/introduction-to-github
-* Hello world tutorial: https://guides.github.com/activities/hello-world/
+* Hello world tutorial: https://docs.github.com/en/get-started/quickstart/hello-world
 
 ## GitHub Desktop
 
