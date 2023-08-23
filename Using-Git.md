@@ -33,3 +33,6 @@ This is a UI tool to use GitHub without the command line: https://desktop.github
 * Searchable Git cheat sheet: https://gitcheatsheet.org/
 * GitHub education cheat sheet (pdf): https://education.github.com/git-cheat-sheet-education.pdf
 * Git cheat sheet (from BU): https://www.bu.edu/tech/files/2019/06/Git_CheatSheet.pdf
+
+## Tips & tricks
+* Removing sensitive data from Git history: https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository
